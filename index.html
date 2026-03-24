@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The View</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+
+<body>
+  <!-- Site header: logo + main navigation -->
+  <header class="site-header">
+    <div class="logo" aria-label="The View logo">V</div>
+
+    <nav class="nav">
+      <a href="#home">Home</a>
+      <a href="#properties">Properties</a>
+      <a href="#locations">Locations</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="home">
+
+    <!-- Hero section with primary message and CTA -->
+    <section class="hero">
+      <h1>Find Your Perfect View</h1>
+      <p>Discover exclusive homes defined by their surroundings.</p>
+      <a class="cta-btn" href="#properties">Explore Views</a>
+    </section>
+
+    <!-- Main view slider section -->
+    <section class="window-section" aria-label="Featured view">
+      <div class="window-frame">
+        <img src="images/gemini main.png" alt="Panoramic city view from a penthouse" />
+      </div>
+
+      <div class="property-info">
+        <p class="location">New York City, USA</p>
+        <p class="price">Penthouse — €28,000,000</p>
+      </div>
+
+      <div class="arrows" aria-label="View navigation">
+  <button class="arrow-btn prev" type="button" aria-label="Previous view">←</button>
+  <button class="arrow-btn next" type="button" aria-label="Next view">→</button>
+</div>
+
+    </section>
+
+    <!-- Property cards grid -->
+    <section class="products" id="properties" aria-label="Featured properties">
+      <div class="products-header">
+        <h2>Featured Properties</h2>
+        <p>Curated homes with views worth waking up to.</p>
+      </div>
+
+       <article class="product-card" data-price="4800000">
+         <img src="images/dubai.png">
+         <div class="card-body">
+           <p class="card-title">Dubai Marina, UAE</p>
+           <p class="card-meta">Penthouse • €4,800,000</p>
+          </div>
+        </article>
+
+        <article class="product-card" data-price="6200000">
+          <img class="card-image" src="images/monaco view.png" alt="Monaco sea view apartment" />
+          <div class="card-body">
+            <p class="card-title">Monaco</p>
+            <p class="card-meta">Sea View • €6,200,000</p>
+          </div>
+        </article>
+
+        <article class="product-card" data-price="28000000">
+          <img class="card-image" src="images/NY .png" alt="New York penthouse skyline view" />
+          <div class="card-body">
+            <p class="card-title">New York City, USA</p>
+            <p class="card-meta">Penthouse • €28,000,000</p>
+          </div>
+        </article>
+
+        <article class="product-card" data-price="7800000">
+          <img class="card-image" src="images/como1.png" alt="Lake Como villa view" />
+          <div class="card-body">
+            <p class="card-title">Lake Como, Italy</p>
+            <p class="card-meta">Villa • €7,800,000</p>
+          </div>
+        </article>
+
+        <article class="product-card" data-price="5400000">
+          <img src="images/Paris.png" alt="Paris luxury apartment view" />
+          <div class="card-body">
+            <p class="card-title">Paris, France</p>
+            <p class="card-meta">Apartment • €5,400,000</p>
+          </div>
+        </article>
+
+        <article class="product-card" data-price="3200000">
+          <img src="images/amsterdam1.png" alt="Amsterdam canal house view" />
+          <div class="card-body">
+            <p class="card-title">Amsterdam, NL</p>
+            <p class="card-meta">Canal House • €3,200,000</p>
+          </div>
+        </article>
+
+        <article class="product-card" data-price="8900000">
+          <img src="images/Los1.png" alt="Los Angeles hills villa view" />
+          <div class="card-body">
+            <p class="card-title">Los Angeles, USA</p>
+            <p class="card-meta">Hills Villa • €8,900,000</p>
+          </div>
+        </article>
+
+        <article class="product-card" data-price="4100000">
+          <img src="images/Bars1.png" alt="Barcelona penthouse sea view" />
+          <div class="card-body">
+            <p class="card-title">Barcelona, Spain</p>
+            <p class="card-meta">Penthouse • €4,100,000</p>
+          </div>
+        </article>
+
+        <article class="product-card" data-price="6700000">
+          <img src="images/Alp1.png" alt="Swiss mountain chalet view" />
+          <div class="card-body">
+            <p class="card-title">Zermatt, Switzerland</p>
+            <p class="card-meta">Chalet • €6,700,000</p>
+          </div>
+        </article>
+
+        <article class="product-card" data-price="5900000">
+          <img src="images/singap1.png" alt="Singapore sky residence view" />
+          <div class="card-body">
+            <p class="card-title">Singapore</p>
+            <p class="card-meta">Sky Residence • €5,900,000</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Simple text list of available locations -->
+    <section class="simple-section" id="locations">
+      <h2>Locations</h2>
+      <p>New York • Dubai • Monaco • Lake Como • Paris • Amsterdam • Los Angeles • Barcelona • Zermatt • Singapore</p>
+    </section>
+
+  <div class="price-filter">
+
+  <label>Min price (€)</label>
+  <input type="number" id="minPrice" placeholder="0">
+
+  <label>Max price (€)</label>
+  <input type="number" id="maxPrice" placeholder="50000000">
+
+  <button id="filterBtn">Apply Filter</button>
+
+  </div>
+
+    <!-- Contact details section -->
+    <section class="simple-section" id="contact">
+      <h2>Contact</h2>
+      <p>Email: info@theview.com • Phone: +31 6 0000 0000</p>
+    </section>
+
+  </main>
+
+  <!-- Footer with legal text and quick links -->
+  <footer class="site-footer">
+    <p>© 2026 The View</p>
+    <div class="footer-links">
+      <a href="#contact">Contact</a>
+      <a href="#">Social</a>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
