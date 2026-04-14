@@ -13,7 +13,6 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 
-
 <body>
   <!-- Site header: logo + main navigation -->
   <header class="site-header">
@@ -24,6 +23,7 @@
       <a href="#properties">Properties</a>
       <a href="#locations">Locations</a>
       <a href="#contact">Contact</a>
+      <a href="cart.html">Cart <span id="cart-count">(0)</span></a>
     </nav>
   </header>
 
@@ -48,10 +48,9 @@
       </div>
 
       <div class="arrows" aria-label="View navigation">
-  <button class="arrow-btn prev" type="button" aria-label="Previous view">←</button>
-  <button class="arrow-btn next" type="button" aria-label="Next view">→</button>
-</div>
-
+        <button class="arrow-btn prev" type="button" aria-label="Previous view">←</button>
+        <button class="arrow-btn next" type="button" aria-label="Next view">→</button>
+      </div>
     </section>
 
     <!-- Property cards grid -->
@@ -61,15 +60,16 @@
         <p>Curated homes with views worth waking up to.</p>
       </div>
 
-       <article class="product-card" data-price="4800000">
-         <img src="images/dubai.png">
-         <div class="card-body">
-           <p class="card-title">Dubai Marina, UAE</p>
-           <p class="card-meta">Penthouse • €4,800,000</p>
+      <div class="product-grid">
+        <article class="product-card" data-name="Dubai Marina, UAE" data-price="4800000">
+          <img src="images/dubai.png" alt="Dubai Marina penthouse view">
+          <div class="card-body">
+            <p class="card-title">Dubai Marina, UAE</p>
+            <p class="card-meta">Penthouse • €4,800,000</p>
           </div>
         </article>
 
-        <article class="product-card" data-price="6200000">
+        <article class="product-card" data-name="Monaco" data-price="6200000">
           <img class="card-image" src="images/monaco view.png" alt="Monaco sea view apartment" />
           <div class="card-body">
             <p class="card-title">Monaco</p>
@@ -77,7 +77,7 @@
           </div>
         </article>
 
-        <article class="product-card" data-price="28000000">
+        <article class="product-card" data-name="New York City, USA" data-price="28000000">
           <img class="card-image" src="images/NY .png" alt="New York penthouse skyline view" />
           <div class="card-body">
             <p class="card-title">New York City, USA</p>
@@ -85,7 +85,7 @@
           </div>
         </article>
 
-        <article class="product-card" data-price="7800000">
+        <article class="product-card" data-name="Lake Como, Italy" data-price="7800000">
           <img class="card-image" src="images/como1.png" alt="Lake Como villa view" />
           <div class="card-body">
             <p class="card-title">Lake Como, Italy</p>
@@ -93,7 +93,7 @@
           </div>
         </article>
 
-        <article class="product-card" data-price="5400000">
+        <article class="product-card" data-name="Paris, France" data-price="5400000">
           <img src="images/Paris.png" alt="Paris luxury apartment view" />
           <div class="card-body">
             <p class="card-title">Paris, France</p>
@@ -101,7 +101,7 @@
           </div>
         </article>
 
-        <article class="product-card" data-price="3200000">
+        <article class="product-card" data-name="Amsterdam, NL" data-price="3200000">
           <img src="images/amsterdam1.png" alt="Amsterdam canal house view" />
           <div class="card-body">
             <p class="card-title">Amsterdam, NL</p>
@@ -109,7 +109,7 @@
           </div>
         </article>
 
-        <article class="product-card" data-price="8900000">
+        <article class="product-card" data-name="Los Angeles, USA" data-price="8900000">
           <img src="images/Los1.png" alt="Los Angeles hills villa view" />
           <div class="card-body">
             <p class="card-title">Los Angeles, USA</p>
@@ -117,7 +117,7 @@
           </div>
         </article>
 
-        <article class="product-card" data-price="4100000">
+        <article class="product-card" data-name="Barcelona, Spain" data-price="4100000">
           <img src="images/Bars1.png" alt="Barcelona penthouse sea view" />
           <div class="card-body">
             <p class="card-title">Barcelona, Spain</p>
@@ -125,7 +125,7 @@
           </div>
         </article>
 
-        <article class="product-card" data-price="6700000">
+        <article class="product-card" data-name="Zermatt, Switzerland" data-price="6700000">
           <img src="images/Alp1.png" alt="Swiss mountain chalet view" />
           <div class="card-body">
             <p class="card-title">Zermatt, Switzerland</p>
@@ -133,7 +133,7 @@
           </div>
         </article>
 
-        <article class="product-card" data-price="5900000">
+        <article class="product-card" data-name="Singapore" data-price="5900000">
           <img src="images/singap1.png" alt="Singapore sky residence view" />
           <div class="card-body">
             <p class="card-title">Singapore</p>
@@ -149,17 +149,15 @@
       <p>New York • Dubai • Monaco • Lake Como • Paris • Amsterdam • Los Angeles • Barcelona • Zermatt • Singapore</p>
     </section>
 
-  <div class="price-filter">
+    <div class="price-filter">
+      <label>Min price (€)</label>
+      <input type="number" id="minPrice" placeholder="0">
 
-  <label>Min price (€)</label>
-  <input type="number" id="minPrice" placeholder="0">
+      <label>Max price (€)</label>
+      <input type="number" id="maxPrice" placeholder="50000000">
 
-  <label>Max price (€)</label>
-  <input type="number" id="maxPrice" placeholder="50000000">
-
-  <button id="filterBtn">Apply Filter</button>
-
-  </div>
+      <button id="filterBtn">Apply Filter</button>
+    </div>
 
     <!-- Contact details section -->
     <section class="simple-section" id="contact">
@@ -177,6 +175,7 @@
       <a href="#">Social</a>
     </div>
   </footer>
+
   <script src="script.js"></script>
 </body>
 </html>

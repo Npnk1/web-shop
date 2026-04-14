@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cart - The View</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="logo">V</div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="index.html#properties">Properties</a>
+      <a href="index.html#locations">Locations</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="products">
+    <div class="products-header">
+      <h2>Your Cart</h2>
+      <p>Selected properties stored in localStorage.</p>
+    </div>
+
+    <table class="cart-table">
+      <thead>
+        <tr>
+          <th>Item</th>
+          <th>Amount</th>
+          <th>Price</th>
+        </tr>
+      </thead>
+      <tbody id="products"></tbody>
+    </table>
+
+    <p id="total" class="cart-total">Totaal: €0.00</p>
+    <button id="clearCartBtn" class="cart-btn clear-btn">Clear cart</button>
+  </section>
+
+  <footer class="site-footer">
+    <p>© 2026 The View</p>
+    <div class="footer-links">
+      <a href="index.html#contact">Contact</a>
+      <a href="#">Social</a>
+    </div>
+  </footer>
+
+  <script src="cart.js"></script>
+</body>
+</html>
